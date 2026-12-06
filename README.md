@@ -53,4 +53,3 @@ npm run build
 npm run lint
 npm test
 ```
->>>>>>> 2ddc148 (first commit)
